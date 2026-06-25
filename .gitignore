@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+.vscode/
+
+mysql_data/
+
+.idea/
+
+.DS_Store
